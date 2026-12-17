@@ -22,6 +22,20 @@ chapter 2
 	6.4 wq = x = write and quit
 	6.5 help
 
+chapter3
+1. s - seek. 
+    use this to find words and move cursor to it.
+this works only for words visible in the screen
+2.  scrolling
+    - ctrl-d scroll down by half page
+    - ctrl-u scroll up by half page
+    - ctrl-y scroll up by one line
+    - ctrl-e scroll down by one line
+3. z mode
+    - zt bring the current line to the top top of the screen 
+    - zb bring it to the bottom
+    - zz middle of the screen 
+
  
 
 
